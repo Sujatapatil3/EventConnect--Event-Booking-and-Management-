@@ -1,0 +1,21 @@
+# Frontend
+f/node_modules/
+f/dist/
+
+# Backend
+b/target/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.idea/
+.settings/
+.classpath
+.project
+
+# Windows
+Thumbs.db
+.DS_Store
